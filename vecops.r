@@ -1,0 +1,10 @@
+v1<-c(1,2,3)
+v2<-c(4,5,6)
+add<-v1+v2
+sub<-v1-v2
+mul<-v1*v2
+div<-v1/v2
+print(add)
+print(sub)
+print(mul)
+print(div)

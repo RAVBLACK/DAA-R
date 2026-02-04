@@ -1,0 +1,7 @@
+v<-c(1,2,3,4,5)
+print(v[v>3])
+print(v[v<3])
+print(v[c(1,3,5)])
+print(v[-c(2,3)])
+v1<-c(apple=1,banana=2,cherry=3,durian=4,elderberry=5)
+print(v1[c("banana","cherry")])

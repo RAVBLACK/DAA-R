@@ -1,0 +1,7 @@
+arr1<-array(1:27,dim=c(3,3,3))
+print(arr1)
+arr2<-array(0,dim=c(3,3,3))
+print(arr2)
+m1<-matrix(c(1,2,3,4,5,6,7,8,9),nrow=3,ncol=3)
+arr1<-array(m1,dim=c(3,3,3))
+print(arr1)
